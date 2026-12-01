@@ -1,0 +1,47 @@
+﻿market,ticker,name,index,price,signal,score,Stock trend % / 종목 추세,Index trend % / 지수 추세,ma60_slope_%,idx_ma60_slope_%,Beat index 1M % / 지수 대비 1개월,above_ma20,above_ma60,aligned_5_10_20,themes,ai_comment
+SG,J36.SI,Jardine Matheson,STI,62.64,STRONG,26.53,0.84,-2.01,0.38,-2.17,16.83,True,True,False,Industrials / Conglomerates,"The provided headlines do not explain the specific reason for Jardine Matheson's relative strength over the index. They only reference an executive resignation and routine inclusion in stock watchlists and broker digests.
+
+KR: 제공된 헤드라인은 자딘 매디슨이 지수 대비 강세를 보이는 구체적인 이유를 설명하지 않습니다. 헤드라인에는 임원 사임 소식과 일반적인 관심 종목 및 증권사 요약에 포함되었다는 내용만 나와 있습니다."
+SG,H78.SI,Hongkong Land,STI,8.86,STRONG,26.31,0.73,-2.01,0.46,-2.17,14.82,True,True,True,Real Estate / Real Estate - Development,"Hongkong Land is outperforming the index likely because DBS maintained a ""buy"" rating on the stock due to firm leasing demand. This positive backdrop helped push its 20-day moving average slope up by 0.73%, while the STI index declined by -2.01%.
+
+KR: 견조한 임대 수요에 힘입어 DBS가 홍콩랜드에 대한 '매수' 의견을 유지한 것이 주가 강세의 가장 큰 요인으로 보입니다. 이러한 호재 덕분에 STI 지수가 -2.01% 하락하는 동안 홍콩랜드의 20일 이동평균선 기울기는 0.73% 상승했습니다."
+SG,Z74.SI,Singtel,STI,4.15,STRONG,20.27,0.93,-2.01,-1.12,-2.17,10.38,True,False,True,Communication Services / Telecom Services,"Singtel is likely outperforming the index due to strong investor sentiment from being named a brokers' top pick and having a safer dividend outlook relative to competitors. Additionally, confidence is bolstered by its pioneering adoption of Singapore's GovTech system for secure AI and robotics tasks.
+
+KR: 싱텔은 증권사들의 최선호주(top pick)로 선정되고 경쟁사 대비 안정적인 배당 전망을 평가받으며 지수 대비 강세를 보이는 것으로 보입니다. 또한, 보안 로봇 및 AI 작업을 위해 GovTech 시스템을 선도적으로 도입한 점이 투자 심리를 추가로 뒷받침하고 있습니다."
+SG,D01.SI,DFI Retail,STI,3.59,STRONG,19.37,0.35,-2.01,-0.35,-2.17,10.65,True,True,False,Consumer Defensive / Grocery Stores,"DFI Retail is currently favored as a top blue-chip stock while competitors face margin squeezes from high costs and cautious shoppers. This allows it to maintain a positive 20-day moving average slope of 0.35% while the broader index has declined by -2.01%.
+
+KR: DFI 리테일은 높은 비용과 신중해진 소비자로 인해 경쟁사들이 마진 압박을 받는 상황에서도 선호되는 주요 우량주로 주목받고 있습니다. 이러한 특성 덕분에 지수의 20일 이동평균선 기울기가 -2.01%로 하락하는 동안 DFI는 0.35%의 양수 기울기를 유지하며 상대적 강세를 나타냈습니다."
+SG,S68.SI,SGX,STI,20.57,STRONGER,15.73,-0.2,-2.01,-3.68,-2.17,10.1,True,False,False,Financial Services / Financial Data & Stock Exchanges,"The provided headlines do not explain why SGX is performing stronger than its index. They only cover dividend increases for small-cap stocks, general market forecasts, and news regarding an unrelated company.
+
+KR:
+제공된 헤드라인은 SGX가 지수보다 강세를 보이는 이유를 설명하지 않습니다. 해당 기사들은 소형주 배당 인상, 일반적인 시장 전망 및 관련 없는 회사에 대한 뉴스만 다루고 있습니다."
+KR,009420.KS,한올바이오파마,KOSPI,60000.0,STRONG,111.47,11.14,-4.09,-1.7,-4.87,74.99,True,True,True,,"The stock is outperforming the index driven by strong momentum in the pharma/bio sector and anticipation surrounding the upcoming topline data announcement for its drug candidate (Imcroprobat GD, MG). Investor sentiment has been further boosted by positive broker coverage, including a 71,000 KRW target price report and inclusion in global top-pick lists.
+
+KR: 제약·바이오주의 전반적인 선전 속에서 '아이메로프로바트 GD, MG'의 탑라인 데이터 발표에 대한 기대감이 주가 강세를 이끌고 있습니다. 여기에 71,000원의 목표주가 리포트와 글로벌 톱 10 종목 선정 등 긍정적인 평가가 더해져 지수 대비 강세를 나타냈습니다."
+KR,180640.KS,한진칼,KOSPI,269000.0,STRONG,109.45,15.57,-4.09,13.16,-4.87,64.12,True,True,True,,"The stock is outperforming the index primarily due to an ongoing management rights dispute involving Hoban accumulating shares of Hanjin Kal. This corporate control battle and Hoban's stake acquisition are driving strong buying interest despite the challenges Hoban faces.
+
+KR: 한진칼이 지수 대비 강세를 보이는 가장 유력한 이유는 호반의 지분 매집으로 인한 경영권 분쟁 이슈 때문입니다. 이러한 경영권 분쟁과 호반의 지분 인수 관련 소식이 주가 상승을 견인하고 있습니다."
+KR,437730.KQ,삼현,KOSDAQ,68100.0,STRONG,101.19,11.08,-1.48,10.58,-3.09,70.06,True,True,True,,"Samhyun is outperforming the index mainly because it secured an exclusive order for core actuator modules from a top North American humanoid robot company. Furthermore, the company is expanding its robotics business by establishing a new System Integration team amidst a general rally in robot stocks.
+
+KR: 삼현은 북미 최상위 휴머노이드 기업으로부터 핵심 액추에이터 모듈을 단독 수주하며 강력한 상승 모멘텀을 얻었습니다. 아울러 로봇 시스템통합팀 신설을 통한 사업 확장과 로봇주 전반의 동반 강세가 지수 대비 우수한 성과를 이끌었습니다."
+KR,053800.KQ,안랩,KOSDAQ,184500.0,STRONG,92.72,13.7,-1.48,17.79,-3.09,56.35,True,True,True,,"AhnLab's outperformance is likely driven by Ahn Cheol-soo buying 4.1 billion won worth of shares at a low point, pushing the stock toward record highs. Additionally, positive momentum stems from the launch of the company's new AI security solution, 'AhnLab AI Plus'.
+
+KR: 안랩의 상대적 강세는 안철수가 저점에서 41억 원을 매수하며 주가가 사상 최고가를 기록한 점이 주요 요인으로 보입니다. 더불어 AI 보안 솔루션인 '안랩 AI 플러스'를 새롭게 출시한 점도 긍정적인 영향을 미쳤습니다."
+KR,263860.KQ,지니언스,KOSDAQ,47450.0,STRONG,91.95,13.54,-1.48,19.78,-3.09,55.9,True,True,True,,"Genians is likely outperforming the index due to a strong upward trend in the information security theme. Additionally, its momentum has been driven by simultaneous net buying from both foreign and institutional investors.
+
+KR: 지니언스는 정보보안 테마의 상승세 영향으로 지수 대비 강세를 보이고 있는 것으로 추정됩니다. 아울러 외국인과 기관 투자자의 동시 순매수가 주가 상승을 이끌었습니다."
+KR,277810.KQ,레인보우로보틱스,KOSDAQ,584000.0,STRONG,91.25,10.37,-1.48,0.76,-3.09,61.55,True,True,True,,"Rainbow Robotics is outperforming the index primarily due to the ""Samsung Electronics effect,"" which drove its stock price up by 30% in a single week. This strong momentum allowed the company to climb to the second-largest market capitalization on the KOSDAQ despite the overall market decline.
+
+KR: 레인보우로보틱스는 일주일 새 주가를 30% 급등시킨 '삼성전자 효과' 덕분에 지수보다 강세를 보이고 있습니다. 이러한 상승세에 힘입어 증시 급락 속에서도 코스닥 시가총액 2위에 올랐습니다."
+KR,060720.KQ,KH바텍,KOSDAQ,17120.0,STRONG,85.44,9.0,-1.48,3.26,-3.09,58.47,True,True,True,,"KH Vatec is outperforming the index as analysts raised its target price on strong expectations for its foldable smartphone business. Additionally, the stock surged due to market enthusiasm for new growth drivers, including robot parts and Samsung's humanoid robot prospects.
+
+KR: KH바텍은 폴더블 스마트폰 핵심 수혜 기대감으로 목표주가가 상향 조정되며 지수 대비 강세를 보이고 있습니다. 또한, 로봇 부품 등 새로운 성장 동력과 삼성 휴머노이드 기술에 대한 기대감이 주가 급등을 이끌었습니다."
+KR,100790.KQ,미래에셋벤처투자,KOSDAQ,19280.0,STRONG,78.15,10.29,-1.48,0.68,-3.09,48.6,True,True,True,,"The stock outperformed the index primarily because news of space data center approvals for SpaceX, in which it holds equity, drove its share price up by over 24%. Performance was further supported by a 120 billion won capital injection from Mirae Asset Capital to strengthen its core venture investment axis.
+
+KR: 지분을 보유한 스페이스X의 우주 데이터센터 승인 소식으로 주가가 24% 이상 급등하며 지수 대비 강세를 보냈습니다. 또한 미래에셋캐피탈이 벤처 사업 강화를 위해 1,200억 원을 출자한 점도 주가 상승을 뒷받침했습니다."
+KR,008930.KS,한미사이언스,KOSPI,61300.0,STRONG,76.22,7.31,-4.09,2.9,-4.87,47.41,True,True,True,,"The provided headlines report a breach of trust lawsuit against company executives and the launch of a new cosmetics product, but they do not explicitly explain the stock's strong outperformance. Therefore, the precise reason for the stock being stronger than the index cannot be determined solely from the given information.
+
+KR: 제공된 뉴스 기사는 경영진에 대한 배임 고소와 신제품 화장품 출시를 다루고 있으나, 주가의 상대적 강세를 명확히 설명하지는 않습니다. 따라서 주어진 정보만으로는 한미사이언스가 지수 대비 강세를 보이는 정확한 이유를 판단할 수 없습니다."
+KR,456160.KQ,지투지바이오,KOSDAQ,50500.0,STRONG,74.95,8.08,-1.48,1.13,-3.09,49.81,True,True,True,,"The stock is outperforming the KOSDAQ index driven by market interest in its long-acting formulation technology and the materialization of its obesity, dementia, and pain drug pipelines. Furthermore, sustained buying pressure from institutions—purchasing for eight consecutive days—has significantly boosted its relative strength.
+
+KR: 이 주식은 장기지속형 제형 기술과 비만, 치매, 통증 파이프라인의 가시화로 주목받으며 코스닥 지수 대비 강세를 보이고 있습니다. 또한, 기관의 8일 연속 순매수 행진이 강한 수급 모멘텀을 더하며 주가 상승을 이끌고 있습니다."
