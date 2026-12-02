@@ -13,6 +13,7 @@ Usage:
 import argparse
 import datetime as dt
 import html
+import io
 import json
 import os
 import re
@@ -45,14 +46,30 @@ STI = {
 }
 
 
+SGX_LIST_URL = "https://api.sgx.com/securities/v1.1?excludetypes=bonds&params=nc,n,lt,type,cur"
+
+
 def universe_sg():
+    """All SGD-traded SGX stocks / REITs / business trusts (S$0.2+). STI 30 if SGX is unreachable.
+    SGX 상장 싱가포르달러 주식·리츠·비즈니스트러스트 전체 (S$0.2 이상). SGX 접속 실패 시 STI 30."""
+    try:
+        r = requests.get(SGX_LIST_URL, headers={**UA, "Accept": "application/json"}, timeout=30)
+        rows = r.json()["data"]["prices"]
+        names = {f"{x['nc']}.SI": x["n"] for x in rows
+                 if x.get("nc") and x.get("type") in ("stocks", "reits", "businesstrusts")
+                 and x.get("cur") == "SGD" and (x.get("lt") or 0) >= 0.2}
+        if len(names) > 100:
+            return names, {"^STI": "STI"}
+        print(f"[SG] SGX list too short ({len(names)}) -> using STI 30")
+    except Exception as e:
+        print(f"[SG] SGX list failed ({type(e).__name__}: {e}) -> using STI 30")
     return {f"{k}.SI": v for k, v in STI.items()}, {"^STI": "STI"}
 
 
 def universe_us():
     r = requests.get("https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
                      headers=UA, timeout=30)
-    df = pd.read_html(r.text)[0]
+    df = pd.read_html(io.StringIO(r.text))[0]
     tickers = {s.replace(".", "-"): n for s, n in zip(df["Symbol"], df["Security"])}
     return tickers, {"^GSPC": "S&P 500"}
 
@@ -77,16 +94,31 @@ def index_for(ticker, market):
 
 # ---------------------------------------------------------------- data
 def download_close(tickers, period="1y"):
-    frames = []
+    return download_close_value(tickers, period)[0]
+
+
+def download_close_value(tickers, period="1y"):
+    """(daily close, daily traded value = close x volume). / (일별 종가, 일별 거래대금)"""
+    closes, values = [], []
     tickers = list(tickers)
     for i in range(0, len(tickers), 100):
         chunk = tickers[i:i + 100]
         df = yf.download(chunk, period=period, auto_adjust=True,
-                         progress=False, threads=True)["Close"]
-        if isinstance(df, pd.Series):
-            df = df.to_frame(chunk[0])
-        frames.append(df)
-    return pd.concat(frames, axis=1).dropna(how="all")
+                         progress=False, threads=True)
+        c, v = df["Close"], df["Volume"]
+        if isinstance(c, pd.Series):
+            c, v = c.to_frame(chunk[0]), v.to_frame(chunk[0])
+        closes.append(c)
+        values.append(c * v)
+    close = pd.concat(closes, axis=1, sort=True).dropna(how="all")
+    return close, pd.concat(values, axis=1, sort=True).reindex(close.index)
+
+
+def most_traded(tickers, values, n, days=20):
+    """Top n tickers by average traded value over the last `days` days.
+    최근 days일 평균 거래대금 상위 n종목."""
+    avg = values[[t for t in tickers if t in values]].tail(days).mean().dropna()
+    return list(avg.sort_values(ascending=False).head(n).index)
 
 
 # ---------------------------------------------------------------- scoring
@@ -131,7 +163,12 @@ def score_stock(close, idx):
     }
 
 
-def screen(market, top, kr_top):
+# Trading universe for the moomoo bot: only the most-traded N stocks are scored.
+# 매매 봇용 대상: 거래대금 상위 N종목만 점수를 매긴다.
+UNIVERSE_TOP = {"SG": 50, "US": 100}
+
+
+def screen(market, top, kr_top, universe_top=None):
     print(f"[{market}] loading universe ...")
     if market == "SG":
         names, indexes = universe_sg()
@@ -140,9 +177,14 @@ def screen(market, top, kr_top):
     else:
         names, indexes = universe_kr(kr_top)
     print(f"[{market}] downloading {len(names)} stocks ...")
-    closes = download_close(list(names) + list(indexes))
+    closes, values = download_close_value(list(names) + list(indexes))
     got = [t for t in names if t in closes and closes[t].notna().any()]
     print(f"[{market}] price data OK for {len(got)}/{len(names)} stocks")
+    n_top = (universe_top or UNIVERSE_TOP).get(market)
+    if n_top and got:
+        keep = set(most_traded(got, values, n_top))
+        names = {t: n for t, n in names.items() if t in keep}
+        print(f"[{market}] scoring the {len(names)} most-traded stocks (20-day average value)")
     if not got or not any(ix in closes and closes[ix].notna().any() for ix in indexes):
         print(f"[{market}] WARNING: no price data (Yahoo blocked / rate-limited / no internet?)")
 
@@ -279,6 +321,12 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--markets", nargs="+", default=["SG", "US", "KR"])
     ap.add_argument("--top", type=int, default=10, help="results per market")
+    ap.add_argument("--trade-top", type=int, default=20,
+                    help="results for SG/US (the moomoo bot's trading list)")
+    ap.add_argument("--sg-universe", type=int, default=UNIVERSE_TOP["SG"],
+                    help="SG: score only the N most-traded stocks")
+    ap.add_argument("--us-universe", type=int, default=UNIVERSE_TOP["US"],
+                    help="US: score only the N most-traded S&P 500 stocks")
     ap.add_argument("--kr-top", type=int, default=200,
                     help="largest N stocks per KR market to scan")
     ap.add_argument("--themes", action="store_true", help="add Naver themes / sectors")
@@ -290,7 +338,9 @@ def main():
     frames = []
     for m in a.markets:
         try:
-            frames.append(screen(m.upper(), a.top, a.kr_top))
+            mk = m.upper()
+            frames.append(screen(mk, a.trade_top if mk in ("SG", "US") else a.top, a.kr_top,
+                                 {"SG": a.sg_universe, "US": a.us_universe}))
         except Exception as e:          # one market failing should not stop the others
             print(f"[{m.upper()}] ERROR: {type(e).__name__}: {e}")
     frames = [f for f in frames if not f.empty]
