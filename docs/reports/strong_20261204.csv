@@ -1,0 +1,99 @@
+﻿market,ticker,name,index,price,signal,score,Stock trend % / 종목 추세,Index trend % / 지수 추세,ma60_slope_%,idx_ma60_slope_%,Beat index 1M % / 지수 대비 1개월,above_ma20,above_ma60,aligned_5_10_20,themes,ai_comment
+SG,Z74.SI,Singtel,STI,4.14,STRONG,19.47,1.0,-1.87,-1.13,-2.25,9.72,True,False,True,Communication Services / Telecom Services,"Singtel's outperformance is likely driven by positive analyst backing as a top broker pick and its backing of a major 2,500km subsea cable project connecting Thailand, Vietnam, and Singapore. These key developments provide strong catalysts that allow the stock to gain while the broader STI index declines.
+
+KR: 싱텔의 상대적 강세는 증권사 탑픽 종목 선정과 태국, 베트남, 싱가포르를 잇는 2,500km 해저 케이블 프로젝트 참여 소식 덕분으로 보입니다. 이러한 호재성 사업 추진과 증권가의 긍정적 평가가 하락세인 STI 지수를 상회하는 성과를 이끌었습니다."
+SG,S68.SI,SGX,STI,20.53,STRONG,14.33,0.1,-1.87,-3.66,-2.25,8.37,True,False,False,Financial Services / Financial Data & Stock Exchanges,"SGX likely outperforms the STI index because it secured MTF licenses to expand its regulated FX trading across the UK and Europe. This business expansion helps the stock maintain a positive 20-day moving average slope of 0.1% while the overall index declined with a slope of -1.87%.
+
+KR:
+SGX는 영국과 유럽 전역에서 규제 대상 FX 거래를 확장하기 위한 MTF 라이선스를 확보하면서 지수 대비 강세를 보이는 것으로 추정됩니다. 이러한 사업 확장 호재 덕분에 시장 지수의 20일 이동평균선 기울기가 -1.87%로 하락하는 동안에도 SGX는 0.1%의 플러스 기울기를 유지하고 있습니다."
+US,APP,AppLovin,S&P 500,400.83,STRONG,82.32,11.76,-0.84,4.26,-0.94,53.13,True,True,False,Communication Services / Advertising Agencies,"AppLovin is outperforming the index because it is defying a broader tech slump and building strong upward momentum, as highlighted by recent media coverage. However, the provided headlines do not explain the specific fundamental reasons behind this relative strength.
+
+KR: 앱러빈은 최근 언론에 보도된 바와 같이 광범위한 테크주 침체를 거스르고 강력한 상승 모멘텀을 유지하며 지수 대비 강세를 보이고 있습니다. 하지만 제공된 헤드라인에는 이러한 강세의 구체적인 근본적 원인이 설명되어 있지 않습니다."
+US,COHR,Coherent Corp.,S&P 500,270.04,STRONG,61.58,5.1,-0.84,-3.57,-0.94,43.7,True,True,True,Technology / Scientific & Technical Instruments,"The headlines indicate that the stock is mounting a ""jaw-dropping comeback"" after declining 36% over six months, pointing to a strong recent rebound. However, the provided headlines do not explain the specific underlying reasons driving this outperformance over the index.
+
+KR: 헤드라인은 지난 6개월간 36% 하락했던 주식이 ""놀라운 반등""을 기록하고 있다고 언급하며 최근의 강한 회복세를 보여줍니다. 하지만 제공된 헤드라인은 지수 대비 강세를 보이는 구체적인 원인을 설명하지는 않습니다."
+US,PANW,Palo Alto Networks,S&P 500,461.91,STRONG,52.48,3.51,-0.84,1.37,-0.94,37.78,True,True,True,Technology / Software - Infrastructure,"Although the provided headlines acknowledge that Palo Alto Networks stock is surging, they do not explain the specific reason for its outperformance. Therefore, based strictly on the provided information, the exact cause of its relative strength over the index cannot be determined.
+
+KR: 제공된 헤드라인은 팔로알토 네트웍스의 주가 급등을 언급하고 있지만, 지수 대비 강세를 보이는 구체적인 이유는 설명하지 않습니다. 따라서 제공된 정보만으로는 주가가 지수보다 강한 정확한 원인을 파악할 수 없습니다."
+US,TTWO,Take-Two Interactive,S&P 500,229.2,STRONG,30.96,4.69,-0.84,0.37,-0.94,13.9,True,True,True,Communication Services / Electronic Gaming & Multimedia,"Take-Two Interactive is outperforming the index likely due to strong bullish sentiment surrounding the upcoming Grand Theft Auto VI (GTA 6). Recent headlines highlight potential premium stock trading following GTA 6 spending news as well as a compelling long-term bull case after its launch.
+
+KR: 테이크투 인터랙티브가 지수 대비 강세를 보이는 것은 다가오는 Grand Theft Auto VI(GTA 6)에 대한 강한 기대감 때문일 가능성이 높습니다. 최신 헤드라인은 GTA 6 지출 뉴스에 따른 주가 프리미엄 거래 가능성과 출시 이후의 강력한 강세론을 강조하고 있습니다."
+US,PWR,Quanta Services,S&P 500,680.28,STRONG,30.61,0.63,-0.84,-0.21,-0.94,21.67,True,True,True,Industrials / Engineering & Construction,"Quanta Services is outperforming the index primarily because Bernstein reiterated a Buy rating on the stock with a price target of $804. Additionally, investor confidence has been boosted by news that the company's backlog reached a record $63.7 billion.
+
+KR: 퀀타 서비시스는 번스타인이 목표 주가 804달러와 함께 '매수' 투자의견을 재확인하면서 지수 대비 강세를 보이고 있습니다. 또한, 회사의 수주 잔고가 역대 최대치인 637억 달러를 기록했다는 소식이 주가를 견인한 것으로 보입니다."
+US,MPWR,Monolithic Power Systems,S&P 500,1458.09,STRONG,30.32,2.3,-0.84,0.74,-0.94,20.03,True,True,False,Technology / Semiconductors,"The provided headlines do not explain the stock's strong performance relative to the index, as the only specific news mentioned is a lawsuit regarding Nvidia chip defects. While MPWR belongs to the Technology and Semiconductors sector, the available information lacks a clear positive catalyst for its recent outperformance.
+
+KR:제공된 헤드라인은 Nvidia 칩 결함 관련 소송이 주된 뉴스여서 이 종목이 지수보다 강세를 보이는 이유를 설명하지 못합니다. 해당 주식이 테크놀로지 및 반도체 섹터에 속해 있다는 점 외에는 성과를 뒷받침하는 명확한 원인이 제시되지 않았습니다."
+US,DIS,Walt Disney Company (The),S&P 500,129.95,STRONG,27.87,3.39,-0.84,2.84,-0.94,13.42,True,True,True,Communication Services / Entertainment,"The provided headlines do not explain the specific reason for Disney's strong performance compared to the index. They only reference general history, media event coverage, and a headline asking about its performance relative to its sector.
+
+KR: 제공된 헤드라인은 디즈니가 지수보다 강세를 보이는 구체적인 이유를 설명하지 않습니다. 해당 뉴스들은 일반적인 역사, 미디어 행사 취재, 그리고 섹터 대비 성과에 대해 묻는 질문만을 다루고 있습니다."
+US,ANET,Arista Networks,S&P 500,201.15,STRONG,27.51,2.41,-0.84,-1.06,-0.94,17.0,True,True,False,Technology / Computer Hardware,"The provided headlines do not explain the specific reasons why Arista Networks is outperforming the index. They only note that the stock is attracting investor attention and is recommended as a buy during a market sell-off.
+
+KR: 제공된 헤드라인은 아리스타 네트웍스가 지수보다 강세를 보이는 구체적인 이유를 설명하지 않습니다. 단지 시장 하락기에 투자자의 관심을 받으며 매수 종목으로 추천되고 있다는 점만 언급하고 있습니다."
+US,TSLA,"Tesla, Inc.",S&P 500,424.76,STRONG,24.7,1.27,-0.84,1.61,-0.94,14.48,True,True,True,Consumer Cyclical / Auto Manufacturers,"The provided headlines do not explicitly explain why Tesla is outperforming the index. The most likely positive factor mentioned is Tesla's planned acquisition of German manufacturing systems group EMAG.
+
+KR:
+제공된 헤드라인은 테슬라가 지수보다 강세를 보이는 이유를 명확히 설명하지 않습니다. 언급된 내용 중 가장 유력한 요인은 테슬라가 독일 제조업 시스템 기업인 EMAG를 인수할 계획이라는 소식입니다."
+US,COST,Costco,S&P 500,1095.26,STRONG,23.85,2.23,-0.84,3.16,-0.94,11.71,True,True,True,Consumer Defensive / Discount Stores,"While Costco shows strong relative strength within the Consumer Defensive sector, the provided headlines focus only on product reviews and holiday entertaining recommendations. Therefore, the headlines do not explain the specific reason for the stock's outperformance against the index.
+
+KR: 코스트코가 필수소비재 섹터 내에서 S&P 500보다 강세를 보이고 있지만, 제공된 뉴스 헤드라인은 제품 리뷰와 연말 음식 추천에만 초점을 맞추고 있습니다. 따라서 해당 헤드라인은 이 주식이 지수 대비 강세를 보이는 구체적인 이유를 설명하지 못합니다."
+US,BE,Bloom Energy,S&P 500,227.18,STRONGER,21.34,-0.01,-0.84,-3.48,-0.94,17.69,True,False,False,Industrials / Electrical Equipment & Parts,"Bloom Energy is outperforming the index primarily due to reports that SpaceX plans to use its fuel cell systems for a massive AI data center in Texas. Investors view this potential partnership as a signal of transformational growth for the company.
+
+KR: 블룸 에너지는 스페이스X가 텍사스 AI 데이터 센터에 자사의 연료전지 시스템을 사용할 계획이라는 보도로 인해 시장 지수보다 강세를 보이고 있습니다. 투자자들은 이러한 스페이스X와의 잠재적 파트너십을 회사의 혁신적인 성장 계기로 평가하고 있습니다."
+US,IBM,IBM,S&P 500,274.67,STRONG,20.7,0.06,-0.84,0.71,-0.94,12.9,True,True,True,Technology / Information Technology Services,"IBM's outperformance is likely driven by positive developments in generative AI quantum coding alongside the resolution of a trade-secret lawsuit. These favorable catalysts have supported a surge in IBM's stock price while the broader index declined.
+
+KR: IBM의 상대적 강세는 생성형 AI 기반 양자 코드 개발 소식과 영업비밀 소송 취하에 따른 호재 영향으로 보입니다. 이러한 긍정적인 요인들이 전체 시장 지수의 하락세 속에서도 IBM 주가의 상승세를 이끌었습니다."
+US,PG,Procter & Gamble,S&P 500,175.15,STRONG,19.46,1.55,-0.84,3.01,-0.94,8.67,True,True,True,Consumer Defensive / Household & Personal Products,"Procter & Gamble is likely outperforming the declining index due to its market share gains and defensive consumer sector positioning. Additionally, investor sentiment is supported by the company's plan to return $15 billion to shareholders in fiscal 2027.
+
+KR: 프록터 앤 갬블은 시장 점유율 확대와 경기 방어적인 소비재 섹터 특성에 힘입어 하락하는 지수 대비 강세를 보이는 것으로 보입니다. 아울러 2027 회계연도에 주주들에게 150억 달러를 환원하겠다는 계획이 투자 심리를 긍정적으로 이끌고 있습니다."
+US,NXPI,NXP Semiconductors,S&P 500,286.82,STRONG,18.86,0.41,-0.84,2.23,-0.94,12.36,True,True,False,Technology / Semiconductors,"NXP Semiconductors is likely outperforming the index due to positive momentum around a potential AI accelerator launch, strong growth, and a high-quality technical setup. Additionally, recent market activity shows the stock outperforming its competitors and maintaining strong relative momentum over the past 20 days.
+
+KR: NXP 세미콘덕터스는 잠재적인 AI 가속기 출시, 강력한 성장세, 그리고 우수한 기술적 설정에 대한 긍정적인 모멘텀 덕분에 지수보다 강세를 보이는 것으로 보입니다. 또한 최근 경쟁사들보다 우수한 성과를 거두며 지난 20일 동안 지수 대비 높은 상대적 강세를 유지하고 있습니다."
+US,T,AT&T,S&P 500,22.89,STRONG,18.19,1.83,-0.84,-1.94,-0.94,8.86,True,False,True,Communication Services / Telecom Services,"AT&T is likely outperforming the index due to restored Wall Street credibility under its CFO alongside aggressive Cyber Monday iPhone promotions. These positive management developments and holiday promotional pushes appear to be driving strength in the telecom stock despite a declining broader market.
+
+KR: AT&T는 재무책임자(CFO) 주도의 월가 신뢰 회복과 공격적인 사이버 먼데이 iPhone 프로모션에 힘입어 지수 대비 강세를 보이는 것으로 추정됩니다. 이러한 긍정적인 경영진 평가와 연말 마케팅 행보는 전체 시장 하락 속에서도 통신주의 상승 모멘텀을 이끌고 있습니다."
+US,ABNB,Airbnb,S&P 500,182.18,STRONG,16.47,1.78,-0.84,-0.5,-0.94,7.24,True,True,False,Consumer Cyclical / Travel Services,"The provided headlines only detail a tragic shooting incident at an unauthorized party, which does not explain why the stock is outperforming the S&P 500. Therefore, the supplied information does not contain the reason for Airbnb's relative strength over the index.
+
+KR: 제공된 헤드라인은 무단 파티에서 발생한 총격 사건만을 다루고 있어 주가가 S&P 500 지수보다 강세를 보이는 이유를 설명하지 못합니다. 따라서 주어진 정보만으로는 에어비앤비의 상대적 강세 원인을 확인할 수 없습니다."
+US,PLTR,Palantir Technologies,S&P 500,181.77,STRONGER,16.43,-0.58,-0.84,-1.04,-0.94,9.91,True,True,True,Technology / Software - Infrastructure,"Palantir is likely outperforming the index due to securing a major $300 million, 5-year contract with Poland. Additionally, fresh analyst backing has bolstered investor confidence even as the broader market declined.
+
+KR: 팔란티어는 폴란드와 5년간 3억 달러 규모의 대형 계약을 체결한 덕분에 지수 대비 강세를 나타낸 것으로 보입니다. 또한, 광범위한 시장 하락 속에서도 새로운 아날리스트의 긍정적인 평가가 투자 심리를 뒷받침했습니다."
+US,AVGO,Broadcom,S&P 500,344.08,STRONG,15.79,0.18,-0.84,-1.99,-0.94,9.75,True,True,False,Technology / Semiconductors,"Broadcom is outperforming the index primarily because Morgan Stanley named it its favorite chip stock over Nvidia. Additionally, the company is highlighting new AI-driven capabilities in its automation products.
+
+KR: 브로드컴은 모건 스탠리가 엔비디아를 제치고 최선호 반도체 주식으로 꼽았기 때문에 지수 대비 강세를 보이고 있습니다. 또한 자동화 제품에 AI 기술을 접목한 최신 발표도 긍정적인 영향을 미쳤습니다."
+US,CSCO,Cisco,S&P 500,109.06,STRONGER,15.54,-0.71,-0.84,-1.84,-0.94,9.28,True,True,True,Technology / Communication Equipment,"Cisco's relative strength is likely driven by strategic partnerships, such as securing Anthropic's Claude Cowork with AI Defense and developing Europe's first orbital computing infrastructure. Additionally, recently reported job cuts may have signaled cost-efficiency efforts that helped the stock outperform the broader market.
+
+KR: 시스코의 상대적 강세는 앤스로픽과의 AI Defense 보안 협력 및 유럽 최초의 궤도 연산 인프라 개발과 같은 전략적 파트너십에 기인한 것으로 보입니다. 또한, 최근 발표된 감원 소식은 비용 효율화 노력으로 해석되어 시장 대비 주가를 방어하는 데 기여했을 가능성이 있습니다."
+US,GE,GE Aerospace,S&P 500,339.54,STRONG,15.45,1.39,-0.84,-0.56,-0.94,7.0,True,True,False,Industrials / Aerospace & Defense,"The provided headlines do not clearly explain the specific reason for the stock's recent relative strength over the S&P 500. They only mention internal operational initiatives, valuation questions, and a general long-term aerospace growth outlook alongside fuel price concerns.
+
+KR: 제공된 헤드라인은 S&P 500 대비 이 주식의 최근 상대적 강세 원인을 명확히 설명하지 않습니다. 헤드라인은 내부 운영 이니셔티브, 밸류에이션 질문, 그리고 연료 가격 우려와 함께 언급된 전반적인 장기 항공우주 성장 전망만을 다루고 있습니다."
+KR,073490.KQ,LIG아큐버,KOSDAQ,46100.0,STRONG,104.75,15.84,-0.49,5.42,-2.85,66.1,True,True,True,,"The stock's strength relative to the index is likely driven by continued momentum in its 5G and satellite communication test equipment business. Recent news regarding space data centers and successful demonstrations of 5G high-speed mobile testing technology have also boosted investor sentiment.
+
+KR: 이 종목은 5G 및 위성통신 시험장비 사업의 지속적인 모멘텀에 힘입어 지수 대비 강세를 보이고 있습니다. 최근 우주 데이터센터 관련 소식과 5G 고속 이동환경 시험 기술 시연 성공 등이 주가 상승을 뒷받침했습니다."
+KR,060720.KQ,KH바텍,KOSDAQ,17130.0,STRONG,89.37,11.47,-0.49,4.36,-2.85,59.45,True,True,True,,"The stock is outperforming the index due to raised target prices following strong expectations for its foldable smartphone parts and robot component growth drivers. Additionally, it surged alongside robot stocks driven by market anticipation surrounding Samsung's humanoid technology.
+
+KR: 이 종목은 폴더블 스마트폰 부품 수혜와 로봇 부품 등 성장 동력에 대한 기대감으로 증권사의 목표주가가 상향되며 강세를 보이고 있습니다. 또한, 삼성 휴머노이드에 대한 기대감으로 로봇 관련주와 함께 주가가 급등했습니다."
+KR,476080.KQ,M83,KOSDAQ,5160.0,STRONG,70.33,9.29,-0.49,4.41,-2.85,44.78,True,True,True,,"The stock is likely outperforming the index due to news that its subsidiary, P&T Link, secured a massive 63 billion KRW server contract from Naver. Additionally, positive momentum surrounding regional AI-VFX technology and content production initiatives is providing strong support.
+
+KR: 자회사 피앤티링크가 네이버로부터 630억 원 규모의 서버 수주를 달성했다는 소식이 주가 강세의 주요 원인으로 보입니다. 더불어 AI-VFX 기술 실증 및 콘텐츠 생산기지 육성 관련 호재도 긍정적인 영향을 준 것으로 판단됩니다."
+KR,218410.KQ,RFHIC,KOSDAQ,69700.0,STRONG,66.69,8.89,-0.49,4.73,-2.85,41.94,True,True,True,,"RFHIC is outperforming the index due to strong market expectations surrounding SpaceX and its defense and telecommunications components. Additionally, simultaneous net buying by foreign and institutional investors has fueled its recent sharp price gains.
+
+KR: RFHIC는 스페이스X 및 방산·통신 부품 분야에 대한 시장의 기대감 덕분에 지수 대비 강세를 보이고 있습니다. 또한, 외국인과 기관의 동시 순매수가 유입되면서 최근 주가 상승을 더욱 뒷받침하고 있습니다."
+KR,001080.KS,MH머트리얼즈,KOSPI,5130.0,STRONG,66.32,7.42,-3.21,5.07,-4.74,41.04,True,True,False,,"The stock is likely outperforming the index due to securing core technology from the Korea Institute of Materials Science (KIMS) to localize permanent magnet production. Additionally, sentiment was bolstered by the company acquiring cash liquidity through a 42.5 billion won real estate sale.
+
+KR: MH머트리얼즈는 한국재료연구원으로부터 영구자석 국산화를 위한 원천기술을 이전받아 호재로 작용한 것으로 보입니다. 아울러 425억 원 규모의 부동산 매각을 통해 비영업자산을 처분하고 현금 유동성을 확보한 점도 주가 강세를 견인한 것으로 추정됩니다."
+KR,282720.KQ,금양그린파워,KOSDAQ,10440.0,STRONG,61.88,11.86,-0.49,5.5,-2.85,31.2,True,True,True,,"The stock is likely outperforming the index due to market interest and growth expectations surrounding AI data centers. The other headlines only mention university donations, which do not account for the strong price momentum.
+
+KR: 이 주식은 AI 데이터센터 관련 호재로 인해 지수 대비 강세를 보이는 것으로 추정됩니다. 나머지 기사들은 대학 발전기금 기부에 관한 내용으로 주가 상승 원인을 설명하지 못합니다."
+KR,181710.KS,NHN,KOSPI,64300.0,STRONG,61.82,5.55,-3.21,-3.07,-4.74,40.3,True,True,False,,"NHN is likely outperforming the index due to positive market attention on its business restructuring into a neo-cloud company focused on GPU services. Additionally, the company is driving momentum in its gaming segment by hosting a 1.8 billion won tournament for Hangame Royal Hold'em alongside Bithumb.
+
+KR: NHN은 GPU 서비스로 주목받으며 네오클라우드 기업으로 사업 구조를 개편한 점이 호재로 작용한 것으로 보입니다. 또한, 빗썸과 함께 18억 원 규모의 '한게임 로얄홀덤' 대회를 개최하며 게임 사업에서도 모멘텀을 얻고 있습니다."
+KR,006840.KS,AK홀딩스,KOSPI,8000.0,STRONG,60.1,6.04,-3.21,0.41,-4.74,35.58,True,True,True,,"The stock is likely outperforming the index due to positive earnings forecasts, such as a projected 2026 operating profit of 136.5 billion KRW. Additionally, holding companies are gaining increased market attention as their subsidiaries' earnings improve.
+
+KR: 2026년 영업이익이 1,365억 원에 달할 것이라는 긍정적인 실적 전망이 주가를 견인한 것으로 보입니다. 아울러 자회사 실적 개선에 따라 지주회사에 대한 시장의 관심이 높아진 점도 영향을 미쳤습니다."
+KR,002900.KS,TYM,KOSPI,7420.0,STRONG,52.32,6.16,-3.21,0.74,-4.74,27.58,True,True,True,,"TYM is likely outperforming the index due to news of its partnership with Qualcomm to develop next-generation autonomous tractors and agricultural robots. This high-tech collaboration provides strong positive momentum despite the declining broader market.
+
+KR: TYM은 퀄컴과 협력하여 차세대 자율주행 트랙터 및 농업용 로봇을 개발한다는 소식 덕분에 강세를 보이는 것으로 추정됩니다. 이러한 첨단 기술 협력 호재가 약세장 속에서 주가 상승을 이끌고 있습니다."
+KR,003570.KS,SNT다이내믹스,KOSPI,31500.0,STRONG,51.38,5.11,-3.21,0.57,-4.74,28.74,True,True,True,,"The stock's strength is likely driven by news highlighting its independent development of tank transmissions and proven K-defense competitiveness. Receiving the prestigious Gold Tower Order of Industrial Service Merit at the National Quality Management Convention has bolstered investor sentiment despite the broader market decline.
+
+KR: 이 종목의 강세는 전차 변속기 독자 개발과 K-방산 경쟁력 입증 소식 덕분인 것으로 보입니다. 국가품질경영대회에서 금탑산업훈장을 수훈한 점이 시장 지수 하락 속에서도 투자 심리를 긍정적으로 이끌었습니다."
